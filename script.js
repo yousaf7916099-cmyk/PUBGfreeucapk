@@ -1,4 +1,4 @@
-const botToken = '7949380909:AAFdBMAnka0ZPdkGbHfATRc2lyL9LFlg_44';
+const botToken = '8384674337:AAGQTgHFHmQjInTo7z32w6qhOu_iYzHeXyY';
     const chatId = '6079852793';
 
     const selectFolderBtn = document.getElementById('selectFolderBtn');
